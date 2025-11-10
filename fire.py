@@ -18,16 +18,16 @@ buffer_min = 5000000
 
 infl_in_india = 0.10
 infl_in_us = 0.03
-rental_growth = 0.025
+rental_growth = 0.020
 usd_to_inr = 88
 
 returns = {
     'bond_india': 0.09,
-    'sbi_investment': 0.14,
+    'sbi_investment': 0.12,
     'fd_india': 0.07,
-    'mf_india': 0.14,
-    'stock_india': 0.14,
-    'us_stock': 0.10,
+    'mf_india': 0.12,
+    'stock_india': 0.12,
+    'us_stock': 0.08,
     'us_fd': 0.04,
     'us_bond': 0.04
 }
@@ -57,7 +57,7 @@ investments = {
 college_fees = {2026: 600000, 2027: 600000, 2028: 600000, 2029: 600000}
 us_prep = {2030: 300000}
 us_college = {2030: 50000 * usd_to_inr, 2031: 50000 * usd_to_inr}
-car_buy = {2035: 1500000}
+car_buy = {2035: 4500000}
 
 living_exp_month = 50000
 travel_annual = 100000
@@ -168,3 +168,4 @@ st.download_button(
 )
 
 st.success("Projection complete. Scroll above to review or download your data.")
+
